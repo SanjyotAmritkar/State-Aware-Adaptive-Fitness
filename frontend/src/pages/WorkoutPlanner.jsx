@@ -393,27 +393,25 @@ const WorkoutPlanner = () => {
               </Button>
             </div>
 
-            {import.meta.env.DEV && (
-              <div className="sm:col-span-2 mt-2 rounded-xl border border-dashed border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-600">
-                <p className="font-semibold text-slate-700">Dev helper: override burnout level</p>
-                <p className="mt-1">
-                  Use this to quickly preview plans for different burnout levels without changing your
-                  actual check-in history.
-                </p>
-                <select
-                  value={debugBurnoutLevel}
-                  onChange={(event) => setDebugBurnoutLevel(event.target.value)}
-                  className="mt-2 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs shadow-sm focus:border-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-100"
-                >
-                  <option value="">Use latest burnout level</option>
-                  <option value="Low">Low 
-                  </option>
-                  <option value="Moderate">Moderate</option>
-                  <option value="High">High</option>
-                  <option value="Critical">Critical</option>
-                </select>
-              </div>
-            )}
+            <div className="sm:col-span-2 mt-2 rounded-xl border border-dashed border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-600">
+              <p className="font-semibold text-slate-700">Dev helper: override burnout level</p>
+              <p className="mt-1">
+                Use this to quickly preview plans for different burnout levels without changing your
+                actual check-in history.
+              </p>
+              <select
+                value={debugBurnoutLevel}
+                onChange={(event) => setDebugBurnoutLevel(event.target.value)}
+                className="mt-2 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs shadow-sm focus:border-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-100"
+              >
+                <option value="">Use latest burnout level</option>
+                <option value="Low">Low 
+                </option>
+                <option value="Moderate">Moderate</option>
+                <option value="High">High</option>
+                <option value="Critical">Critical</option>
+              </select>
+            </div>
 
           </form>
         </Card>
